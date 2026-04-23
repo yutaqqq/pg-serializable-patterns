@@ -1,0 +1,19 @@
+linters:
+  enable:
+    - revive
+    - govet
+    - errcheck
+    - staticcheck
+    - unused
+    - gofmt
+    - misspell
+    - unconvert
+    - gosimple
+linters-settings:
+  revive:
+    rules:
+      - name: exported
+        disabled: true
+      - name: unused-parameter
+        arguments:
+          - allowRegex: "^_"
